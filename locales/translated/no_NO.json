@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Deaktivere gjestelinken?",
     "disableLinkDescription": "Anonyme SSH-seere blir koblet fra umiddelbart, og den gjeldende linken slutter å fungere.",
     "linkCopied": "Link kopiert",
+    "copyFailed": "Kunne ikke kopiere lenken",
     "roles": "R roller",
     "users": "Brukere",
     "searchUsers": "Søk etter brukere",

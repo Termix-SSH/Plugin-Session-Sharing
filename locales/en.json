@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Disable the guest link?",
     "disableLinkDescription": "Anonymous SSH viewers will be disconnected immediately and the current link will stop working.",
     "linkCopied": "Link copied",
+    "copyFailed": "Could not copy the link",
     "roles": "Roles",
     "users": "Users",
     "searchUsers": "Search users",

@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "Disabilitare il link ospite?",
     "disableLinkDescription": "Gli spettatori SSH anonimi verranno disconnessi immediatamente e il link corrente smetterà di funzionare.",
     "linkCopied": "Link copiato",
+    "copyFailed": "Impossibile copiare il link",
     "roles": "Ruoli",
     "users": "Utenti",
     "searchUsers": "Cerca utenti",

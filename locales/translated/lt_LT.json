@@ -105,6 +105,7 @@
     "disableLinkConfirmTitle": "Išjungti svečio nuorodą?",
     "disableLinkDescription": "Anoniminiai SSH žiūrovai bus nedelsiant atjungti, o dabartinė nuoroda nustos veikti.",
     "linkCopied": "Nuoroda nukopijuota",
+    "copyFailed": "Nepavyko nukopijuoti nuorodos",
     "roles": "Vaidmenys",
     "users": "Naudotojai",
     "searchUsers": "Ieškoti naudotojų",

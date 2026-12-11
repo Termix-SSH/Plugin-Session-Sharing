@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Misafir bağlantısı devre dışı bırakılsın mı?",
     "disableLinkDescription": "Anonim SSH izleyicileri hemen bağlantısı kesilecek ve mevcut bağlantı çalışmayı durduracaktır.",
     "linkCopied": "Bağlantı kopyalandı",
+    "copyFailed": "Bağlantı kopyalanamadı",
     "roles": "Roller",
     "users": "Kullanıcılar",
     "searchUsers": "Kullanıcıları ara",

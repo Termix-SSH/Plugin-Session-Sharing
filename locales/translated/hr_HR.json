@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "Onemogućiti poveznicu za goste?",
     "disableLinkDescription": "Anonimni SSH promatrači bit će odmah odspojeni, a trenutna poveznica će prestati raditi.",
     "linkCopied": "Poveznica kopirana",
+    "copyFailed": "Nije moguće kopirati poveznicu",
     "roles": "Uloge",
     "users": "Korisnici",
     "searchUsers": "Pretraži korisnike",

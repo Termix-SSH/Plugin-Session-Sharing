@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "Vols desactivar l'enllaç per a convidats?",
     "disableLinkDescription": "Els espectadors SSH anònims es desconnectaran immediatament i l'enllaç actual deixarà de funcionar.",
     "linkCopied": "Enllaç copiat",
+    "copyFailed": "No s'ha pogut copiar l'enllaç",
     "roles": "Rols",
     "users": "Usuaris",
     "searchUsers": "Cercar usuaris",

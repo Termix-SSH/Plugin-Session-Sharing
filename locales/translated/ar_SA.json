@@ -109,6 +109,7 @@
     "disableLinkConfirmTitle": "هل تريد تعطيل رابط الضيف؟",
     "disableLinkDescription": "سيتم قطع اتصال مشاهدي SSH المجهولين فوراً وسيتوقف الرابط الحالي عن العمل.",
     "linkCopied": "تم نسخ الرابط",
+    "copyFailed": "تعذر نسخ الرابط",
     "roles": "الأدوار",
     "users": "المستخدمون",
     "searchUsers": "البحث عن المستخدمين",

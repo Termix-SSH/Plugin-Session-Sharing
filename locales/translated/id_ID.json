@@ -99,6 +99,7 @@
     "disableLinkConfirmTitle": "Nonaktifkan tautan tamu?",
     "disableLinkDescription": "Penonton SSH anonim akan diputuskan segera dan tautan saat ini akan berhenti berfungsi.",
     "linkCopied": "Tautan disalin",
+    "copyFailed": "Tidak dapat menyalin tautan",
     "roles": "Peran",
     "users": "Pengguna",
     "searchUsers": "Cari pengguna",

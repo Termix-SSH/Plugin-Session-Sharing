@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Gastlink uitschakelen?",
     "disableLinkDescription": "Anonieme SSH-kijkers worden onmiddellijk afgekoppeld en de huidige link werkt niet meer.",
     "linkCopied": "Link gekopieerd",
+    "copyFailed": "Kon de link niet kopiëren",
     "roles": "Rollen",
     "users": "Gebruikers",
     "searchUsers": "Gebruikers zoeken",

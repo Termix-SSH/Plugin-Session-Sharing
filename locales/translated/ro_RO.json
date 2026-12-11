@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "Dezactivezi link-ul pentru oaspeți?",
     "disableLinkDescription": "Vizualizatorii SSH anonimi vor fi deconectați imediat, iar link-ul curent va înceta să funcționeze.",
     "linkCopied": "Link copiat",
+    "copyFailed": "Nu s-a putut copia link-ul",
     "roles": "Roluri",
     "users": "Utilizatori",
     "searchUsers": "Caută utilizatori",

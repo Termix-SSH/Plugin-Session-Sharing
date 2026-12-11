@@ -105,6 +105,7 @@
     "disableLinkConfirmTitle": "Wyłączyć link dla gości?",
     "disableLinkDescription": "Anonimowi widzowie SSH zostaną odłączeni natychmiast, a bieżący link przestanie działać.",
     "linkCopied": "Link skopiowany",
+    "copyFailed": "Nie udało się skopiować linku",
     "roles": "Role",
     "users": "Użytkownicy",
     "searchUsers": "Szukaj użytkowników",

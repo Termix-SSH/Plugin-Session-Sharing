@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "A vendég hivatkozás letiltása?",
     "disableLinkDescription": "Az anonim SSH megtekintők azonnal leválasztásra kerülnek, és a jelenlegi hivatkozás érvényét veszti.",
     "linkCopied": "Hivatkozás másolva",
+    "copyFailed": "Nem sikerült másolni a linket",
     "roles": "Szerepkörök",
     "users": "Felhasználók",
     "searchUsers": "Felhasználók keresése",

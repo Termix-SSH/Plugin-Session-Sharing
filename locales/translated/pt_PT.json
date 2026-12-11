@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "Desativar o link de convidado?",
     "disableLinkDescription": "Os visualizadores SSH anónimos serão desconetados imediatamente e o link atual deixará de funcionar.",
     "linkCopied": "Link copiado",
+    "copyFailed": "Não foi possível copiar o link",
     "roles": "Funções",
     "users": "Utilizadores",
     "searchUsers": "Pesquisar utilizadores",

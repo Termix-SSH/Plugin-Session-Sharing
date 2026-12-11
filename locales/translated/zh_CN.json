@@ -99,6 +99,7 @@
     "disableLinkConfirmTitle": "禁用访客链接？",
     "disableLinkDescription": "匿名 SSH 查看者将立即断开连接，当前链接也将失效。",
     "linkCopied": "链接已复制",
+    "copyFailed": "无法复制链接",
     "roles": "角色",
     "users": "用户",
     "searchUsers": "搜索用户",

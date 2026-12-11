@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Deaktiver gæstelinket?",
     "disableLinkDescription": "Anonyme SSH-seere vil blive afbrudt straks, og det aktuelle link holder op med at virke.",
     "linkCopied": "Link kopieret",
+    "copyFailed": "Kunne ikke kopiere linket",
     "roles": "Rolle",
     "users": "Brugere",
     "searchUsers": "Søg efter brugere",

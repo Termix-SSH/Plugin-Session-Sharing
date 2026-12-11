@@ -99,6 +99,7 @@
     "disableLinkConfirmTitle": "Lumpuhkan pautan tetamu?",
     "disableLinkDescription": "Penonton SSH tanpa nama akan diputuskan sambungannya serta-merta dan pautan semasa akan berhenti berfungsi.",
     "linkCopied": "Pautan disalin",
+    "copyFailed": "Tidak dapat menyalin pautan",
     "roles": "Peranan",
     "users": "Pengguna",
     "searchUsers": "Cari pengguna",

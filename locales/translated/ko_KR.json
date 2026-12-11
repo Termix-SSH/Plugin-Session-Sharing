@@ -99,6 +99,7 @@
     "disableLinkConfirmTitle": "게스트 링크를 비활성화하시겠습니까?",
     "disableLinkDescription": "익명 SSH 시청자의 연결이 즉시 끊기고 현재 링크는 사용 중지됩니다.",
     "linkCopied": "링크가 복사되었습니다",
+    "copyFailed": "링크를 복사할 수 없습니다",
     "roles": "역할",
     "users": "사용자",
     "searchUsers": "사용자 검색",

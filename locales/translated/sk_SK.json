@@ -105,6 +105,7 @@
     "disableLinkConfirmTitle": "Zakázať odkaz pre hostí?",
     "disableLinkDescription": "Anonymní SSH diváci budú okamžite odpojení a aktuálny odkaz prestane fungovať.",
     "linkCopied": "Odkaz skopírovaný",
+    "copyFailed": "Nepodarilo sa skopírovať odkaz",
     "roles": "Roly",
     "users": "Používatelia",
     "searchUsers": "Vyhľadať používateľov",

@@ -105,6 +105,7 @@
     "disableLinkConfirmTitle": "Onemogočiti povezavo za goste?",
     "disableLinkDescription": "Anonimni SSH gledalci bodo takoj odstavljene, trenutna povezava pa bo prenehala delovati.",
     "linkCopied": "Povezava kopirana",
+    "copyFailed": "Povezave ni bilo mogoče kopirati",
     "roles": "Vloge",
     "users": "Uporabniki",
     "searchUsers": "Išči uporabnike",

@@ -7,6 +7,7 @@ import {
   Checkbox,
   Select2,
   PanelSearch,
+  copyToClipboard,
 } from "@termix-ssh/plugin-sdk/ui";
 import { Input } from "@termix-ssh/plugin-sdk/ui";
 import {
@@ -190,7 +191,7 @@ export function ShareSessionModal({
   async function handleCopyLink() {
     if (!createdLink) return;
     try {
-      await navigator.clipboard.writeText(createdLink);
+      if (!(await copyToClipboard(createdLink))) return;
       toast.success(t("sessionSharing.linkCopied"));
     } catch {
       // clipboard API unavailable, ignore

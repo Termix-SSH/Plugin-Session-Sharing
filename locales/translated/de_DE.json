@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Gast-Link deaktivieren?",
     "disableLinkDescription": "Anonyme SSH-Zuschauer werden sofort getrennt und der aktuelle Link funktioniert nicht mehr.",
     "linkCopied": "Link kopiert",
+    "copyFailed": "Link konnte nicht kopiert werden",
     "roles": "Rollen",
     "users": "Benutzer",
     "searchUsers": "Benutzer durchsuchen",

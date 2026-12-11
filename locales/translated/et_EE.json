@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Kas lülitada külalise link välja?",
     "disableLinkDescription": "Anonüümsed SSH-vaatajad ühendatakse kohe lahti ja praegune link lakkab töötamast.",
     "linkCopied": "Link kopeeritud",
+    "copyFailed": "Linki ei õnnestunud kopeerida",
     "roles": "Rollid",
     "users": "Kasutajad",
     "searchUsers": "Otsi kasutajaid",

@@ -99,6 +99,7 @@
     "disableLinkConfirmTitle": "要停用訪客連結嗎？",
     "disableLinkDescription": "匿名 SSH 檢視者將立即斷開連線，且目前的連結將失效。",
     "linkCopied": "連結已複製",
+    "copyFailed": "無法複製連結",
     "roles": "角色",
     "users": "使用者",
     "searchUsers": "搜尋使用者",

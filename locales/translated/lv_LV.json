@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "Atspējot viesu saiti?",
     "disableLinkDescription": "Anonīmie SSH skatītāji tiks nekavējoties atslēgti, un pašreizējā saite vairs nestrādās.",
     "linkCopied": "Saite nokopēta",
+    "copyFailed": "Neizdevās kopēt saiti",
     "roles": "Lomas",
     "users": "Lietotāji",
     "searchUsers": "Meklēt lietotājus",

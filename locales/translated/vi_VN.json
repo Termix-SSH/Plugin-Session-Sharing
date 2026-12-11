@@ -99,6 +99,7 @@
     "disableLinkConfirmTitle": "Vô hiệu hóa liên kết khách?",
     "disableLinkDescription": "Người xem SSH ẩn danh sẽ bị ngắt kết nối ngay lập tức và liên kết hiện tại sẽ ngừng hoạt động.",
     "linkCopied": "Đã sao chép liên kết",
+    "copyFailed": "Không thể sao chép liên kết",
     "roles": "Vai trò",
     "users": "Người dùng",
     "searchUsers": "Tìm kiếm người dùng",

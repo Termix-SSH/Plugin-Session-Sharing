@@ -25,6 +25,7 @@ import {
   FormFooter,
   ToolbarBand,
   LoadingState,
+  copyToClipboard,
 } from "@termix-ssh/plugin-sdk/ui";
 import { CollabMembersSidebar } from "./CollabMembersSidebar";
 import {
@@ -503,7 +504,8 @@ export function CollabRoomTab({
       await backend.assertCurrent();
       const url = meetingGuestUrl(backend.publicUrl, token);
       if (!url) throw new Error(t("collab.linkRequiresServer"));
-      await navigator.clipboard.writeText(url);
+      if (!(await copyToClipboard(url)))
+        throw new Error(t("collab.copyFailed"));
       toast.success(t("collab.linkCopied"));
     } catch (error) {
       toast.error(getErrorMessage(error));

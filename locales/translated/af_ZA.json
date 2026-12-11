@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Deaktiveer die gas-skakel?",
     "disableLinkDescription": "Anonieme SSH-kykers sal onmiddellik afgeskakel word en die huidige skakel sal ophou werk.",
     "linkCopied": "Skakel gekopieer",
+    "copyFailed": "Kon nie die skakel kopieer nie",
     "roles": "Rolle",
     "users": "Gebruikers",
     "searchUsers": "Soek gebruikers",

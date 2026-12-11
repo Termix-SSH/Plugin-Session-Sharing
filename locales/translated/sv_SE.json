@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Vill du inaktivera gästlänken?",
     "disableLinkDescription": "Anonyma SSH-tittare kopplas bort omedelbart och den nuvarande länken slutar fungera.",
     "linkCopied": "Länk kopierad",
+    "copyFailed": "Kunde inte kopiera länken",
     "roles": "Roller",
     "users": "Användare",
     "searchUsers": "Sök efter användare",

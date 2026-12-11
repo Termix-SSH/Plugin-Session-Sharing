@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "¿Desactivar el enlace para invitados?",
     "disableLinkDescription": "Los espectadores SSH anónimos se desconectarán inmediatamente y el enlace actual dejará de funcionar.",
     "linkCopied": "Enlace copiado",
+    "copyFailed": "No se ha podido copiar el enlace",
     "roles": "Roles",
     "users": "Usuarios",
     "searchUsers": "Buscar usuarios",

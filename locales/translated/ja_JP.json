@@ -99,6 +99,7 @@
     "disableLinkConfirmTitle": "ゲストリンクを無効化しますか？",
     "disableLinkDescription": "匿名の SSH 視聴者はすぐに切断され、現在のリンクは使用できなくなります。",
     "linkCopied": "リンクをコピーしました",
+    "copyFailed": "リンクをコピーできませんでした",
     "roles": "役割",
     "users": "ユーザー",
     "searchUsers": "ユーザーを検索",

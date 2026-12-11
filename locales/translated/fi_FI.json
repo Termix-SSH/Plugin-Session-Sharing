@@ -101,6 +101,7 @@
     "disableLinkConfirmTitle": "Poistetaanko vieraiden linkki käytöstä?",
     "disableLinkDescription": "Anonyymit SSH-katselijat katkaistaan välittömästi ja nykyinen linkki lakkaa toimimasta.",
     "linkCopied": "Linkki kopioitu",
+    "copyFailed": "Linkkiä ei voitu kopioida",
     "roles": "Roolit",
     "users": "Käyttäjät",
     "searchUsers": "Hae käyttäjiä",

@@ -103,6 +103,7 @@
     "disableLinkConfirmTitle": "לבטל את קישור האורחים?",
     "disableLinkDescription": "צופי SSH אנונימיים ינותקו מיד והקישור הנוכחי יפסיק לעבוד.",
     "linkCopied": "הקישור הועתק",
+    "copyFailed": "לא ניתן להעתיק את הקישור",
     "roles": "תפקידים",
     "users": "משתמשים",
     "searchUsers": "חפש משתמשים",
